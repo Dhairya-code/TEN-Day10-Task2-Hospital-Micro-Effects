@@ -1,0 +1,7 @@
+{
+  "hospitalName": "AuraCare Medical Center",
+  "port": 3001,
+  "toastDurationMs": 2800,
+  "loadingDelayMs": 600,
+  "maxMessageLength": 120
+}

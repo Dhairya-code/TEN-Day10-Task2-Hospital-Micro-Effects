@@ -1,0 +1,10 @@
+{
+  "name": "day10-task2-hospital-micro-effects",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Day 10 Task 2: Aesthetic CSS Micro-effects for Hospital Appointment Booking",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/*.test.js"
+  }
+}
